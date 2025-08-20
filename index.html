@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lil Topaz - Official Artist Site</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="navbar">
+    <div class="logo">🎵 Lil Topaz</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#music">Music</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="admin.html">Admin</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Lil Topaz</h1>
+    <p>Authentic music, connecting raw emotion with rhythm...</p>
+  </div>
+  <canvas id="notesCanvas"></canvas>
+</section>
+
+<!-- Music Section -->
+<section class="container" id="music">
+  <h2 class="section-title">Latest Tracks</h2>
+  <div class="music-grid" id="musicGrid"></div>
+</section>
+
+<!-- News Section -->
+<section class="container" id="news">
+  <h2 class="section-title">Latest News</h2>
+  <div class="news-grid" id="newsGrid"></div>
+</section>
+
+<!-- Contact Section -->
+<section class="container" id="contact">
+  <h2 class="section-title">Get In Touch</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2025 Lil Topaz. All rights reserved.</p>
+</footer>
+</body>
+</html>

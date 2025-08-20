@@ -1,0 +1,70 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Poppins', sans-serif; background:#0f0f0f; color:#fff; line-height:1.6; overflow-x:hidden; }
+
+/* Header */
+header { background:rgba(0,0,0,0.8); padding:20px; text-align:center; position:sticky; top:0; z-index:1000; }
+.navbar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+.nav-links { list-style:none; display:flex; gap:20px; }
+.nav-links a { color:#fff; text-decoration:none; transition:0.3s; }
+.nav-links a:hover { color:#ff007f; }
+.logo { font-size:1.5rem; font-weight:bold; color:#ff007f; }
+
+/* Sections */
+section { padding:60px 20px; text-align:center; position:relative; z-index:1; }
+h2.section-title { color:#ff007f; margin-bottom:20px; }
+
+/* Forms */
+form { max-width:400px; margin:auto; text-align:left; background:rgba(255,255,255,0.05); padding:20px; border-radius:10px; }
+form input, form textarea, form button { width:100%; margin-bottom:10px; padding:10px; border:none; border-radius:5px; }
+form button { background:#ff007f; color:white; cursor:pointer; transition:0.3s; }
+form button:hover { background:#e60073; }
+
+/* Music & News Grids */
+.music-grid, .news-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+.track-card, .news-card { background:rgba(255,255,255,0.05); padding:15px; border-radius:10px; overflow:hidden; transition:transform 0.3s; }
+.track-card:hover, .news-card:hover { transform:scale(1.03); }
+.track-cover img, .news-image img { width:100%; border-radius:10px; }
+.track-info h4, .news-content h3 { margin:10px 0 5px; color:#ff007f; }
+
+/* Footer */
+footer { background:#000; padding:15px; text-align:center; font-size:0.9rem; color:#bbb; }
+
+/* Floating Notes Container */
+#floating-notes {
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  overflow:hidden;
+  z-index:0;
+}
+
+/* Individual Note */
+.note {
+  position:absolute;
+  color: rgba(255,255,255,0.7);
+  font-size: 20px;
+  animation-name: floatNotes;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* Floating Notes Animation */
+@keyframes floatNotes {
+  0%   { transform: translateY(100vh) rotate(0deg); opacity: 0.5; }
+  100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+}
+
+/* Canvas fallback for hero section */
+#notesCanvas {
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:0;
+}

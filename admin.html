@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel - Lil Topaz</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="admin.js" defer></script>
+</head>
+<body>
+    <h1>Admin Panel</h1>
+
+    <!-- Login Form -->
+    <div id="loginDiv">
+        <h2>Login</h2>
+        <input type="email" id="adminEmail" placeholder="Email">
+        <input type="password" id="adminPassword" placeholder="Password">
+        <button id="loginBtn">Login</button>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="adminDashboard" style="display:none;">
+        <h3>Upload New Music</h3>
+        <form id="musicUploadForm">
+            <input type="text" id="trackTitle" placeholder="Track Title" required>
+            <input type="text" id="trackArtist" placeholder="Artist Name" required>
+            <input type="file" id="trackCover" accept="image/*" required>
+            <input type="file" id="trackAudio" accept="audio/*" required>
+            <button type="submit" class="btn">Upload Music</button>
+        </form>
+            
+        <h3>Post News Update</h3>
+        <form id="newsUploadForm">
+            <input type="text" id="newsTitle" placeholder="News Title" required>
+            <textarea id="newsContent" placeholder="Content" required></textarea>
+            <input type="file" id="newsImage" accept="image/*" required>
+            <button type="submit" class="btn">Post News</button>
+        </form>
+    </div>
+</body>
+</html>
